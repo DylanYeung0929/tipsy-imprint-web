@@ -52,6 +52,10 @@ npm run deploy     # 构建 + wrangler deploy（Cloudflare Pages）
 
 ## 许可证 / License
 
-除另有注明外，本仓库中由 DylanYeung0929 有权授权的原创代码与文档采用 [MIT License](LICENSE)。第三方代码、依赖、合作成果、数据集、赛题、图片、字体及其他素材不因本许可证而改变授权，仍适用各自的许可与权利声明。
+本仓库中由 DylanYeung0929 有权重新授权的原创内容采用 [MITNC-1.1](LICENSE)。第三方代码、依赖、合作成果、数据集、赛题、游戏内容、图片、字体和其他素材仍适用各自的原有许可与权利声明。MITNC-1.1 是源代码可用许可证，不是 OSI 认可的开源许可证。
 
-Unless otherwise noted, original code and documentation that DylanYeung0929 has the right to license are available under the [MIT License](LICENSE). This grant does not relicense third-party code, dependencies, jointly authored works, datasets, problem statements, images, fonts, or other assets; their respective licenses and rights remain applicable.
+Original material in this repository that DylanYeung0929 has the right to relicense is available under [MITNC-1.1](LICENSE). Third-party code, dependencies, jointly authored works, datasets, problem statements, game content, images, fonts and other assets remain subject to their own licenses and rights. MITNC-1.1 is source-available, not an OSI-approved open-source license.
+
+此前按 [MIT 许可证发布的版本](https://github.com/DylanYeung0929/tipsy-imprint-web/blob/77d896948b147ab60e401cc5cb0548e915f74f91/LICENSE)仍受其原有许可约束；本次变更不撤销既有授权。
+
+Previously released versions under the [MIT License](https://github.com/DylanYeung0929/tipsy-imprint-web/blob/77d896948b147ab60e401cc5cb0548e915f74f91/LICENSE) remain subject to their original terms; existing grants are not revoked.
